@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Join Team Ark</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
+
+<div class="bg-white max-w-lg w-full rounded-xl shadow p-6">
+
+  <h2 class="text-2xl font-bold text-center mb-4">Join Team Ark</h2>
+
+  <form id="joinForm" class="space-y-4">
+
+    <!-- Name -->
+    <input id="name" required placeholder="Full Name"
+      class="w-full border p-2 rounded"/>
+
+    <!-- Birth Month -->
+    <select id="birthMonth" class="w-full border p-2 rounded">
+      <option value="">Birth Month</option>
+      <option value="1">January</option>
+      <option value="2">February</option>
+      <option value="3">March</option>
+      <option value="4">April</option>
+      <option value="5">May</option>
+      <option value="6">June</option>
+      <option value="7">July</option>
+      <option value="8">August</option>
+      <option value="9">September</option>
+      <option value="10">October</option>
+      <option value="11">November</option>
+      <option value="12">December</option>
+    </select>
+
+    <!-- Birth Day -->
+    <input id="birthDay" type="number" min="1" max="31"
+      placeholder="Birth Day"
+      class="w-full border p-2 rounded"/>
+
+    <!-- Church -->
+    <input id="church" placeholder="Church Attended"
+      class="w-full border p-2 rounded"/>
+
+    <!-- Brought By -->
+    <select id="broughtBy" class="w-full border p-2 rounded">
+      <option value="">Who brought you?</option>
+      <option>Leader A</option>
+      <option>Leader B</option>
+      <option>Leader C</option>
+    </select>
+
+    <!-- Leadership -->
+    <p class="font-semibold">Join Leadership Team?</p>
+
+    <div class="flex gap-4">
+      <label><input type="radio" name="leadership" value="yes"> Yes</label>
+      <label><input type="radio" name="leadership" value="no"> No</label>
+    </div>
+
+    <!-- Extra Leadership Questions -->
+    <div id="leadershipBox" class="hidden space-y-2">
+      <textarea id="why" placeholder="Why do you want to join?"
+        class="w-full border p-2 rounded"></textarea>
+    </div>
+
+    <!-- Follow Up -->
+    <p class="font-semibold">Can we assign leaders to follow you up?</p>
+
+    <div class="flex gap-4">
+      <label><input type="radio" name="follow" value="yes"> Yes</label>
+      <label><input type="radio" name="follow" value="no"> No</label>
+    </div>
+
+    <button
+      class="w-full bg-blue-600 text-white py-2 rounded">
+      Submit
+    </button>
+
+  </form>
+
+</div>
+
+<script>
+document.getElementById("joinForm").addEventListener("submit", e => {
+  e.preventDefault()
+
+  // Demo mode: go straight to thank you page
+  window.location.href = "thankyou.html"
+})
+</script>
+
+</body>
+</html>
